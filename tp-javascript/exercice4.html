@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice 4</h1>
+    <!-- Votre contenu HTML ici -->
+
+    <script>
+      let prenom ;
+      let age ;
+       prenom = prompt("Quel est votre prénom ?");
+      age = prompt("Quel est votre âge ?");
+          Number(age);
+         let  anneeNaissance = 2025 - age ;
+         alert(`Bonjour [${prenom}] ! Vous êtes né(e) vers [${anneeNaissance}]. `);
+          if (confirm("Afficher dans la console ?")) {
+            console.log(`prénom : ${prenom} âge : ${age} , année de naissance:${anneeNaissance}`)
+          }
+          
+    </script>
+  </body>
+</html>
