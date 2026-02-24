@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice 7 </h1>
+
+    <h1> Calculatrice de cercle</h1>
+   <div id="rayon"></div>
+   <div id="perimetre"></div>
+   <div id="surface"></div>
+
+    <script>
+      const PI = Math.PI ;
+        let Rayon ;
+        Rayon =  Number(prompt("Veuillez saisir le rayon du cercle :"));
+
+        if (!isNaN(Rayon) && Rayon > 0) {
+         let périmètre = 2 * PI * Rayon ;
+         let surface = PI * Rayon * Rayon ;
+
+        document.getElementById( "rayon").innerHTML =  "RAYON :" + Rayon + "cm" ;
+        document.getElementById("perimetre").innerHTML = "PERIMETRE EST : " + périmètre.toFixed(2) + "cm" ;
+        document.getElementById("surface").innerHTML =  "SURFACE EST :" + surface.toFixed(2) + "cm²" ;
+        } else {
+          document.getElementById("rayon").textContent = "Veuillez entrer un rayon valide";
+        }
+        console.log(`Rayon est : [${Rayon}]`);
+        console.log(`perimetre est : [${périmètre}]`);
+        console.log(`Surface  est : [${surface}]`);
+
+    </script>
+  </body>
+</html>
